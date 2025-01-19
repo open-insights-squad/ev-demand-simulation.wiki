@@ -7,12 +7,18 @@ By analyzing scenarios with different numbers of new EVs and user habits, the pr
 - **Origin/destination surveys:** Used for generating a synthetic population of Agent Based Models (ABM) that will create power consumption patterns based on survey data for a certain area.
 - **Power consumption open data:** Current power consumption data that will be the base for adding the ABM power consumption charts and analyze the impact of the electric vehicle introduction.
 
+# Data processing and modeling
+
+OD data provides information about which zone and home each vehicle belongs to, and the trip profile for each one of them. This will allow generating different agent profiles with different characteristics, that can be expanded to generate a synthetic population able to simulate the expected behaviour of vehicles within the OD zonification.
+
+![EV Agent generation diagram](https://github.com/open-insights-squad/ev-demand-simulation/blob/78dd3a6284eae32ee1d17964c8668e63cabe5e6e/assets/img/od-to-agent-diagram.png)
+
+
 # Expected output
 
 A dashboard in which the user can configure different parameters (percentage of EV, profiles) and will show the result of a simulation based on the parameters and how it would impact current power consumption trends.
 
 
-![EV Agent generation diagram](https://github.com/open-insights-squad/ev-demand-simulation/blob/78dd3a6284eae32ee1d17964c8668e63cabe5e6e/assets/img/od-to-agent-diagram.png)
 
 
 
