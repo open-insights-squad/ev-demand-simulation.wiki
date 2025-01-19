@@ -11,7 +11,7 @@ By analyzing scenarios with different numbers of new EVs and user habits, the pr
 
 A dashboard in which the user can configure different parameters (percentage of EV, profiles) and will show the result of a simulation based on the parameters and how it would impact current power consumption trends.
 
-![EV Agent Sample chart](assets/img/agent-chart.png)
+![EV Agent Sample chart](https://github.com/open-insights-squad/ev-demand-simulation/blob/78dd3a6284eae32ee1d17964c8668e63cabe5e6e/assets/img/agent-chart.png)
 
 
 
