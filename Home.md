@@ -4,5 +4,6 @@ By analyzing scenarios with different numbers of new EVs and user habits, the pr
 
 # Input data
 
-- *Origin/destination surveys
+- **Origin/destination surveys:** Used for generating a synthetic population of Agent Based Models (ABM) that will create power consumption patterns based on survey data for a certain area.
+- **Power consumption open data:** Current power consumption data that will be the base for adding the ABM power consumption charts and analyze the impact of the electric vehicle introduction.
 
