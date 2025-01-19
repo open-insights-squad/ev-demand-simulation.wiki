@@ -13,6 +13,17 @@ OD data provides information about which zone and home each vehicle belongs to, 
 
 ![EV Agent generation diagram](https://github.com/open-insights-squad/ev-demand-simulation/blob/78dd3a6284eae32ee1d17964c8668e63cabe5e6e/assets/img/od-to-agent-diagram.png)
 
+Each vehicle or agent will then be able to generate power consumption data, based on its behaviour. There will be 3 variables that will generate data over time:
+
+- Battery status: Amount of kW remaining in the battery of the vehicle. The difference between the EV total battery and the remaining battery status is already a potential demand for the electric infrastructure, that will be required when the vehicle is plugged to charge.
+- Battery consumption: Each trip will generate some battery consumption, that will then demand power in the battery, reducing its charge.
+- Battery charge: Each time the vehicle is plugged it will demand kW to the network, depending on the usage profile and charging point specs (kWH, time of day, fully or partial charge).
+
+![EV Agent Sample chart](https://github.com/open-insights-squad/ev-demand-simulation/blob/78dd3a6284eae32ee1d17964c8668e63cabe5e6e/assets/img/agent-chart.png)
+
+
+A randomization of the agents, plus the creation of different types of agents based on the input data, will generate a population that will generate a demand curve (battery charge) that can be added to the current power consumption trends in order to calculate and visualize the impact.
+
 
 # Expected output
 
@@ -25,8 +36,6 @@ A dashboard in which the user can configure different parameters (percentage of 
 ![Dashboard Sample chart](https://github.com/open-insights-squad/ev-demand-simulation/blob/78dd3a6284eae32ee1d17964c8668e63cabe5e6e/assets/img/dashboard-chart.png)
 
 
-
-![EV Agent Sample chart](https://github.com/open-insights-squad/ev-demand-simulation/blob/78dd3a6284eae32ee1d17964c8668e63cabe5e6e/assets/img/agent-chart.png)
 
 
 
